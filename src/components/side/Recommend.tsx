@@ -22,7 +22,7 @@ const RecommendList = ({ repositories }: { repositories: RecommendItem[] }) => (
         href={`/repository/${item.full_name}`}
         key={item.rid}
       >
-        <div className='flex cursor-pointer flex-row rounded-md py-2 hover:bg-gray-50 hover:text-blue-400 dark:text-gray-200 dark:hover:bg-gray-700 dark:hover:text-blue-400'>
+        <div className='flex cursor-pointer flex-row rounded-md py-[5px] hover:bg-gray-50 hover:text-blue-400 dark:text-gray-200 dark:hover:bg-gray-700 dark:hover:text-blue-400'>
           <div className='flex w-full items-center px-1'>
             <HostedImage
               className='w-10 rounded-full border border-gray-100 dark:border-gray-900'

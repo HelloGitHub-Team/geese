@@ -78,7 +78,7 @@ export const RecommendSkeleton = ({ loop }: Props) => {
   return (
     <div>
       {Array.from({ length: loop }, (_, i) => (
-        <div key={i} className='flex flex-row rounded-md py-2'>
+        <div key={i} className='flex flex-row rounded-md py-[5px]'>
           <div className='flex w-full items-center px-1'>
             <div className='rounded-full bg-gray-100 dark:bg-gray-700'>
               <div className='h-10 w-10' />
