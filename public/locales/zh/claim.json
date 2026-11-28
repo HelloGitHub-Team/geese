@@ -7,6 +7,7 @@
   "badge_theme_neutral": "普通",
   "badge_theme_dark": "黑暗",
   "badge_theme_small": "极简",
+  "badge_theme_small_dark": "简黑",
   "copy": {
     "text": "复制代码",
     "success": "复制成功",

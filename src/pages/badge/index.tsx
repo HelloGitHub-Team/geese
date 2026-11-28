@@ -91,10 +91,9 @@ const EmbedPage: NextPage = () => {
   const handleCopy = async () => {
     if (!isLogin) return login();
     const pageURL = `https://hellogithub.com/repository/${fullName}`;
-    const text =
-      theme === 'small'
-        ? `<a href="${pageURL}" target="_blank"><img src="${svgFile}" alt="Featured｜HelloGitHub" /></a>`
-        : `<a href="${pageURL}" target="_blank"><img src="${svgFile}" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>`;
+    const text = theme.startsWith('small')
+      ? `<a href="${pageURL}" target="_blank"><img src="${svgFile}" alt="Featured｜HelloGitHub" /></a>`
+      : `<a href="${pageURL}" target="_blank"><img src="${svgFile}" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>`;
     if (isReady) {
       (await copy(text))
         ? message.success(t('copy.success'))
@@ -200,6 +199,12 @@ const EmbedPage: NextPage = () => {
                             onClick={() => handleTheme('small')}
                           >
                             {t('badge_theme_small')}
+                          </div>
+                          <div
+                            className={themeClassName('small_dark')}
+                            onClick={() => handleTheme('small_dark')}
+                          >
+                            {t('badge_theme_small_dark')}
                           </div>
                         </div>
                       </div>

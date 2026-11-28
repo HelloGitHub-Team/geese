@@ -7,6 +7,7 @@
   "badge_theme_neutral": "White",
   "badge_theme_dark": "Dark",
   "badge_theme_small": "Small",
+  "badge_theme_small_dark": "Small Dark",
   "copy": {
     "text": "Copy Code",
     "success": "Copy Successful",
